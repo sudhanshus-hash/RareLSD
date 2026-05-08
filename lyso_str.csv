@@ -1,0 +1,64 @@
+"Id","enz","ec","pdb","helix","sheet","coil","gene","family"
+"S_1000","Sialidase4","3.2.1.18","1a14","3.43","43.95","52.61","NEU4","GH33"
+"S_1001","N(4) (beta-acetylglucosaminyl) L-asparaginase","3.5.1.26","1apy","30.46","26.49","43.05","AGA","Ntn-hydrolase"
+"S_1002","Arylsulphatase A","3.1.6.8","1auk","29.94","18.50","51.56","ASRA","Arylsulphatase"
+"S_1003","Cathepsin L1","3.4.22.15","1cs8","35.44","18.67","45.89","CTSL1","Papain cysteine protease (C1)"
+"S_1004","Cathepsin Z","3.4.18.1","1ef7","26.03","26.45","47.52","CTSZ","Papain cysteine protease (C1)"
+"S_1005","L-Aminoacid oxidase","1.4.3.2","1f8r","40.01","21.79","38.20","IL4I1","Flavin monoamine oxidase"
+"S_1006","Alpha Mannosidase","3.2.1.24","1fmi","48.68","12.50","38.82","MAN2B1","GH38"
+"S_1007","Arylsulphatase B","3.1.6.12","1fsu","28.00","18.32","53.68","ARSB","Arylsulphatase"
+"S_1008","Cathepsin D","3.4.23.5","1lyw","13.24","41.89","44.87","CTSD","peptidase A1 (Aspartic Protease)"
+"S_1009","Cathepsin F","3.4.22.41","1m6d","30.61","23.13","46.26","CTSF","Papain cysteine protease(C1)"
+"S_1010","Palmitoylprotein thioesterase 2","3.1.2.22","1pja","43.28","13.81","42.91","PPT2","palmitoylprotein thioesterase"
+"S_1011","Alpha galactosidase A","3.2.1.22","1r46","28.81","22.66","48.53","GLA","GH27"
+"S_1012","Acid phosphatase type 5, tartrate resistant (UTEROERRIN)","3.1.3.2","1war","23.55","23.87","52.58","ACP5","Histidine acid phosphatase"
+"S_1013","Formylglycine-generating enzyme","1.8.3.7","1y1e","16.18","20.59","63.24","SUMF1","sulfatase-modifying factor"
+"S_1014","Ganglioside GM2 activator","3.2.1.52","2af9","9.20","51.53","39.26","GM2A","Ntn-hydrolase"
+"S_1015","Sialidase1","3.2.1.18","2f0z","6.74","51.69","41.57","NEU1","GH33"
+"S_1016","Beta Hexosaminidase alpha-subunit","3.2.1.52","2gk1","33.80","20.61","45.59","HEXA","GH20"
+"S_1017","gammaGlutamyl hydrolase","3.4.19.9","2isp","50.31","14.11","35.58","GGH","peptidase C26"
+"S_1018","N-acetylglucosamine-1-phosphotransferasesubunits alpha/beta","2.7.8.17","2n6d","15.70","26.74","57.56","GNPTAB","Stealth"
+"S_1019","Cathepsin K","3.4.22.38","3c9e","29.30","23.26","47.44","CTSK","Papain cysteine protease (C1)"
+"S_1020","Cathepsin B","3.4.22.1","3cbk","19.89","32.97","47.14","CTSB","peptidase C1"
+"S_1021","Tripeptidylpeptidase I","3.4.14.9","3ee6","28.83","24.76","46.41","TPPI","peptidase S53 domain"
+"S_1022","Palmitoylprotein thioesterase 1","3.1.2.22","3gro","43.12","14.13","42.75","PPT1"," palmitoylprotein thioesterase"
+"S_1023","Alpha-N-acetylgalactosaminidase","3.2.1.49","3h53","31.01","24.16","44.83","NAGA","GH 27"
+"S_1024","Cathepsin V","3.4.22.43","3h6s","18.15","31.38","50.47","CTSV","Papain cysteine protease (C1)"
+"S_1025","Beta Glucuronidase","3.2.1.31","3hn3","22.76","33.25","43.99","GUSB","GH2"
+"S_1026","Acid lipase","3.1.1.13","3jw8","41.55","16.90","41.55","LIPA","a/b Hydrolasefold lipase"
+"S_1027","Glucosylceramidase","3.2.1.45","3ke0","26.76","28.47","44.77","GBA","GH30"
+"S_1028","ProXaa carboxypeptidase","3.4.16.2","3n2z","43.67","13.57","42.76","PRCP","peptidase S28"
+"S_1029","Cathepsin C","3.4.14.1","3pdf","17.95","35.61","46.44","CTSC","peptidase C1"
+"S_1030","Ribonuclease T2","3.1.27.-","3t0o","36.73","19.39","43.88","RNASET2","Rnase T2"
+"S_1031","Beta Galactosidase 1","3.2.1.23","3wez","24.60","29.11","46.29","GLB1","GH35"
+"S_1032","Protective protein (cathepsin A)","3.4.16.5","4ci9","34.46","20.72","44.82","CTSA","peptidase S10"
+"S_1033","N-acetylglucosamine-6-sulphatase","3.1.6.4","4fdj","25.99","17.46","56.55","GALNS","Arylsulphatase"
+"S_1034","N-sulphoglucosamine sulphohydrolase","3.10.1.1","4mhx","29.95","18.34","51.71","SGSH","sulphatase"
+"S_1035","Alpha L-iduronidase","3.2.1.76","4obs","26.60","30.81","42.59","IDUA","GH39"
+"S_1036","Alpha L-Fucosidase, tissue","3.2.1.51","4psp","25.52","22.25","52.23","FUCA1","GH29"
+"S_1037","Phospholipase A2, Group XV","2.3.1-","4x90","35.44","20.88","43.68","PLA2G15","lipase"
+"S_1038","Alphacetylglucosaminidase","3.2.1.50","4xwh","50.69","10.56","38.75","NAGLU","GH89"
+"S_1039","Beta Hexosaminidase beta-subunit","3.2.1.52","5bro","34.49","22.24","43.27","HEXB","GH20"
+"S_1040","Heparanase","3.2.1.166","5e8m","31.81","28.10","40.09","HPSE","GH79"
+"S_1041","Myeloperoxidase","1.11.2.2","5fiw","37.76","8.63","53.61","MPO","Peroxidase"
+"S_1042","Iduronate 2 sulphatase","3.1.6.13","5fql","29.98","21.10","48.92","IDS","Sulfatase"
+"S_1043","N-acetylglucosamine-6-sulphatase","3.1.6.14","5g2v","34.01","16.80","49.19","GNS","sulfatase"
+"S_1044","Chitotriosidase1","3.2.1.14","5hbf","31.10","25.68","43.23","CHIT1","GH18"
+"S_1045","Sphingomyelin phosphodiesterase"," 3.1.4.12","5jg8","36.83","15.39","47.78","SMPD1","Acid sphingomyelise"
+"S_1046","Legumain (Asparaginyl Endopeptidase)","3.4.22.34","5lub","32.38","19.92","47.70","LGMN","peptidase C13"
+"S_1047","Beta Mannosidase","3.2.1.25","5n6u","21.82","34.00","44.17","MANBA","GH2"
+"S_1048","Acid alpha-glucosidase","3.2.1.20","5nn3","21.89","29.82","48.28","GAA","GH31"
+"S_1049","Cathepsin S","3.4.22.27","5qbu","29.61","22.78","47.61","CTSS","Papain cysteine protease (C1)"
+"S_1050","N-acetylsphingosine amidohydrolase (acid ceramidase) 1"," 3.5.1.23","5u7z","34.56","26.23","39.21","ASAH1","Acid  ceramidase"
+"S_1051","Natriuretic Peptide Receptor B/Guanylate Cyclase B","4.6.1.2","6ces","30.49","17.93","51.58","NPR2","adenylyl cyclase class-4/guanylyl cyclase"
+"S_1052","Cathepsin H","3.4.22.16","6czk","36.54","19.23","44.23","CTSH","Papain cysteine protease (C1)"
+"S_1053","Thiol reductase, ginterferon inducible","1.8.-.-","c3ghaA","47.51","12.15","40.33","IFI30","GILT"
+"S_1054","Galactocerebrosidase","3.2.1.46","c3zr6A","18.01","34.47","47.52","GALC","GH59"
+"S_1055","Arylsulphatase G","3.1.6.-","c4fdiA","26.58","15.19","58.23","ARSG","Arylsulphatase"
+"S_1056","Deoxyribonuclease 2 alpha","3.1.22.1","c5i3eB","18.84","28.70","52.46","DNASE2","Dse II f"
+"S_1057","Dicetylchitobiase","3.4.22.1","c5zl9A","31.38","22.29","46.33","CTBS","GH18"
+"S_1058","Acid phosphatase","3.1.3.2","d1nd6a","45.45","14.08","40.47","ACP2","Histidine acid phosphatase"
+"S_1059","Heparaglucosaminide Nacetyltransferase (TMEM76)","2.3.1.78","d1qlec","56.07","0.00","43.93","HGSNAT","Acetyltransfersases"
+"S_1060","Sialate O-acetylesterase","3.1.1.53","d1zmba1","45.21","7.88","46.92","SIAE","Hydrolyases"
+"S_1061","Cathepsin O","3.4.22.42","d7pcka","31.77","16.39","51.84","CTSO","Papain cysteine protease (C1)"
+"","","","","","","","",""

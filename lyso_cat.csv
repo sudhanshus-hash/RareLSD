@@ -1,0 +1,94 @@
+"id","dis","cat","man6p","gene","prot","enzlevel"
+"D_1010","Aspartylglycosaminuria (AGU)","Mucolipidosis","yes","AGA","cat enz","nr"
+"D_1011","Niemann-Pick disease(type A)","Mucolipidosis","yes","SMPD1","cat enz","0.1-0.35"
+"D_1012","Niemann-Pick disease(type B)","Mucolipidosis","yes","SMPD1","cat enz","0.25-0.46"
+"D_1013","Niemann-Pick disease(type C1 / chronic neuronopathic formD)","Mucolipidosis","no","NPC1","TMP","nr"
+"D_1014","Niemann-Pick disease(type C2)","Mucolipidosis","yes","NPC2","tp","nr"
+"D_1015","Niemann-Pick disease(type D / Nova Scotian type)","Mucolipidosis","no","NPC1","TMP","nr"
+"D_1016","Fucosidosis","Mucolipidosis","yes","FUCA1","cat enz","nr"
+"D_1017","Geleo Physic Dysplasia","Mucolipidosis","na","FBN1/ADAMTSL2","na","nr"
+"D_1018","Lysosomal Acid Lipase Deficiency ","Mucolipidosis","yes","LIPA","cat enz","nr"
+"D_1019","cholesteryl ester storage disease (later-onset)","Mucolipidosis","yes","LIPA","cat enz","nr"
+"D_1020","Alpha Mannosidosis","Mucolipidosis","yes","MAN2B1","cat enz","nr"
+"D_1021","Beta Mannosidosis","Mucolipidosis","yes","MANBA","cat enz","nr"
+"D_1022","Metachromatic leukodystrophy due to saposin B deficiency","Mucolipidosis","yes","PSAP","cat enz","nr"
+"D_1023","Metachromatic Leukodystrophy","Mucolipidosis","yes","ARSA","cat enz","0.0-0.3"
+"D_1024","ML I – Neuramidase Deficiency(Sialidoses)","Mucolipidosis","yes","NEU1","cat enz","nr"
+"D_1025","ML II – I-Cell Disease","Mucolipidosis","na","GNPTAB","na","nr"
+"D_1026","ML III – Pseudo Hurler Polydystrophy","Mucolipidosis","na","GNPTAB","na","nr"
+"D_1027","ML IV","Mucolipidosis","na","MCOLN1","tp","nr"
+"D_1028","Sialic Acid Storage Disease","Mucolipidosis","na","SLC17A5","na","nr"
+"D_1029","Chanarin-Dorfman syndrome(myopathy)","Mucolipidosis","na","PNPLA2","na","nr"
+"D_1030","Chanarin-Dorfman syndrome(ichthyosis)","Mucolipidosis","na","CGI58","na","nr"
+"D_1032","Mucolipidosis II alpha/beta","Mucolipidosis","na","GNPTAB","na","nr"
+"D_1033","Mucolipidosis IIIC / ML III GAMMA","Mucolipidosis","na","GNPTG","na","nr"
+"D_1034","Neuramidase 4 Deficiency","Mucolipidosis","yes","NEU4","na","nr"
+"D_1035","Winchester","Mucolipidosis","na","MMP14","na","nr"
+"D_1036","Wolman disease","Mucolipidosis","yes","LIPA","cat enz","nr"
+"D_1037","MPS I – Hurler, Hurler Scheie and Scheie","Mucopolysacchridosis","yes","IDUA","cat enz","2.1-12"
+"D_1038","MPS II – Hunter","Mucopolysacchridosis","yes","IDS","cat enz","0.0-9.3"
+"D_1039","Sanfilippo syndrome Type D / MPS IIID ","Mucopolysacchridosis","yes","GNS","cat enz","nr"
+"D_1040","Sanfilippo syndrome Type B / MPS IIIB","Mucopolysacchridosis","yes","NAGLU","cat enz","0.6-4.7"
+"D_1041","Sanfilippo syndrome Type C / MPS IIIC","Mucopolysacchridosis","na","HGSNAT","cat enz","nr"
+"D_1042","Sanfilippo Type A / MPS IIIA","Mucopolysacchridosis","yes","SGSH","cat enz","0.01-0.24"
+"D_1043","MPS IVA – Morquio","Mucopolysacchridosis","yes","GALNS","cat enz","4.0-5.2"
+"D_1044","MPS VI – Maroteaux-Lamy","Mucopolysacchridosis","yes","GLB1","cat enz","0.0-0.25"
+"D_1045","MPS VII – Sly","Mucopolysacchridosis","yes","GUSB","cat enz","0.0-27.8"
+"D_1046","MPS IX – Natowicz","Mucopolysacchridosis","yes","HYAL1","cat enz","nr"
+"D_1047","Fabry disease (alpha-galactosidase A)","Gangliosidosis","yes","GLA","cat enz","nr"
+"D_1048","Schindler disease (alpha-galactosidase B)","Gangliosidosis","yes","NAGA","cat enz","nr"
+"D_1049","GM1 gangliosidoses - GM1","Gangliosidosis","na","GM2A","cat enz","0.0-15.3"
+"D_1050","Sandhoff disease","Gangliosidosis","yes","HEXB","cat enz","33.0-382.0"
+"D_1051","Tay–Sachs (disease AB variant)","Gangliosidosis","yes","HEXA","cat enz","0.0-23.4"
+"D_1052","Combined saposin deficiency","Gangliosidosis","yes","PSAP","accessory protein","nr"
+"D_1053","Gaucher disease type I ","Gangliosidosis","yes","GBA","cat enz","0.0-4.6"
+"D_1054","Gaucher disease type II ","Gangliosidosis","yes","GBA","cat enz","nr"
+"D_1055","Gaucher disease type III ","Gangliosidosis","yes","GBA","cat enz","0.0-4.0"
+"D_1056","Gaucher disease type IIIC ","Gangliosidosis","yes","GBA","cat enz","nr"
+"D_1058","Multiple sulfatase deficiency ","Gangliosidosis","na","SUMF1","cat enz","nr"
+"D_1059","Farber disease","Gangliosidosis","yes","ASAH1","cat enz","nr"
+"D_1060","Krabbe disease","Gangliosidosis","yes","GALC","cat enz","0.0-5.50"
+"D_1061","GSD II / GSD 2 (Pompe's disease )","Glycogenosis","yes","GAA","cat enz","0.0-0.19"
+"D_1062","Type IIb Danon disease","Glycogenosis","na","LAMP2","protein import (other)","nr"
+"D_1063","Type III (Amylo-1,6-Glucosidase deficiency)-Forbe’s or Cori’s disease","Glycogenosis","na","AGL","na","nr"
+"D_1064","Type IV (Branching Enzyme deficiency)-Andersons disease of Amylopectinosis","Glycogenosis","na","GBE","na","nr"
+"D_1065","Type V (Muscle Phosphorylase deficiency)-McArdle’s disease","Glycogenosis","na","PYGM ","na","nr"
+"D_1066","TYPE VI (LIVER PHOSPHORYLASE DEFICIENCY)- HERS’ DISEASE","Glycogenosis","na","PYGL","na","nr"
+"D_1067","Type VII (Muscle and erythrocyte phosphofructokinase deficiency)-Taruis’ disease","Glycogenosis","na","PFKM","na","nr"
+"D_1068","Type IX (Liver and muscle phosphorylase kinase deficiency)","Glycogenosis","na","PHKA2/PHKB/PHKG2/PHKA1","na","nr"
+"D_1069","Type X (cAMP dependent protein kinase A deficiency)\n","Glycogenosis","na","ENO3","na","nr"
+"D_1070","Neuronal ceroid lipofuscinoses Atypical, infantile","Lipofucinosis","na","CLN6","na","nr"
+"D_1071","Type 1 Santavuori–Haltia disease / infantile NCL ","Lipofucinosis","na","PPT1","cat enz","3.0-9.3"
+"D_1072","Type 2 Jansky–Bielschowsky disease / late infantile NCL ","Lipofucinosis","yes","TPP1","na","4.3-22.5"
+"D_1073","Type 3 Batten–Spielmeyer–Vogt disease / juvenile NCL ","Lipofucinosis","yes","CLN3","TMP","nr"
+"D_1074","Type 4 Kufs disease / adult NCL ","Lipofucinosis","na","CLN6","na","nr"
+"D_1075","Type 5 Finnish Variant / late infantile ","Lipofucinosis","na","CLN5","cat enz","nr"
+"D_1076","Type 6 Late infantile variant ","Lipofucinosis","na","CLN6","na","nr"
+"D_1077","Type 7 ","Lipofucinosis","na","MFSD8 ","tp","nr"
+"D_1078","Type 8 Northern epilepsy ","Lipofucinosis","na","CLN8","na","nr"
+"D_1079","Type 8 Turkish late infantile ","Lipofucinosis","na","CLN8","na","nr"
+"D_1080","Type 9 German/Serbian late infantile (unknown)","Lipofucinosis","na","CLN9","na","nr"
+"D_1081","Type 10 Congenital cathepsin D deficiency ","Lipofucinosis","yes","CTSD","cat enz","nr"
+"D_1082","Type 11 Adult variant","Lipofucinosis","na","GRN","na","nr"
+"D_1083","Type 12 Kufor–Rakeb syndrome","Lipofucinosis","na","ATP13A2","na","nr"
+"D_1084","Type 13 Adult Kuf type","Lipofucinosis","na","CTSF","na","nr"
+"D_1085","Type 14 Progressive myoclonus epilepsy 3","Lipofucinosis","na","KCTD7","na","nr"
+"D_1086","Cystinosis(adult nonnephropathic)","Lysosomal transport diseases","na","CTNS","tp","nr"
+"D_1087","Cystinosis(Late-onset juvenile or adolescent nephropathic type)","Lysosomal transport diseases","na","CTNS","tp","nr"
+"D_1088","Cystinosis(Infantile nephropathic )","Lysosomal transport diseases","na","CTNS","tp","nr"
+"D_1089","Pycnodysostosis","Lysosomal transport diseases","na","CTSK","cat enz","nr"
+"D_1090","Salla disease / sialic acid storage disease","Lysosomal transport diseases","na","SLC17A5","tp","nr"
+"D_1091","Infantile free sialic acid storage disease","Lysosomal transport diseases","na","SLC17A5","na","nr"
+"D_1092","Lowe oculocerebrorenal syndrome","Dent Complex","na","OCRL","na","nr"
+"D_1093","Charcot-Marie-Tooth type 4J","Dent Complex","na","FIG4","na","nr"
+"D_1094","Yunis-Varon syndrome","Dent Complex","na","FIG4","na","nr"
+"D_1095","Bilateral temporooccipital polymicrogyria (BTOP)","Dent Complex","na","FIG4","na","nr"
+"D_1096","X-linked hypercalciuric nephrolithiasis, Dent-1","Dent Complex","na","CLCN5","na","nr"
+"D_1097","Dent disease 2","Dent Complex","na","OCRL","na","nr"
+"D_1098","Chediak Higashi Syndrome ","Hypopigmentation","na","LYST","na","nr"
+"D_1099","Griscelli Syndrome, type 3","Hypopigmentation","na","MLPH","na","nr"
+"D_1100","Griscelli Syndrome, type 1(Elejalde syndrome)","Hypopigmentation","na","MYO5A","na","nr"
+"D_1101","Griscelli Syndrome, type 2","Hypopigmentation","na","RAB27A","na","nr"
+"D_1102","Hermanski–Pudlak disease types 1–8","Hypopigmentation","na","HPSE 1-8","adaptor","nr"
+"D_1103","Papillon Lefevre syndrome","Palmoplantar keratoderma (OTHER)","yes","CTSC","cat enz","nr"
+"D_1104","Action myoclonus–renal failure (AMRF)","Integral membrane Protein Disorder(OTHER)","na","SCARB2 /LIMP2","TMP","nr"
