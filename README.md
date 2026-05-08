@@ -10,6 +10,8 @@ Akhter, S., Kaur, H., Agrawal, P., & Raghava, G. P. S. (2019).
 **RareLSD: a manually curated database of lysosomal enzymes associated with rare diseases.** *Database*, 2019, baz112. 
 [https://doi.org/10.1093/database/baz112](https://doi.org/10.1093/database/baz112)
 
+The dataset can be also found on Zenodo (https://doi.org/10.5281/zenodo.20079096)
+
 ## About the Database
 
 RareLSD was developed to address the lack of a centralized repository for the proteins involved in lysosomal storage defects. These rare monogenic disorders, caused by the malfunctioning of hydrolytic enzymes within the lysosome, lead to the toxic accumulation of undegraded substrates. RareLSD provides a one-stop compendium for researchers to understand these biocatalysts from a molecular and clinical perspective.
